@@ -19,4 +19,9 @@ SVMs (Linear and RBF) on the CICDDoS2019 dataset.
   so that gap should be read with caution.
 
 ## Dataset
-CICDDoS2019, Canadian Institute for Cybersecurity.
+[CICDDoS2019](https://www.unb.ca/cic/datasets/ddos-2019.html),
+Canadian Institute for Cybersecurity.
+
+All CSV files from the first day (12 January) were used (11 files).
+A sample of flows was drawn from them for the experiments.
+The data is not included in this repository.
