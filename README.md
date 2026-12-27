@@ -19,4 +19,4 @@ SVMs (Linear and RBF) on the CICDDoS2019 dataset.
   so that gap should be read with caution.
 
 ## Dataset
-CICDDoS2019, Canadian Institute for Cybersecurity. Not included in this repository.
+CICDDoS2019, Canadian Institute for Cybersecurity.
